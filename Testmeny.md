@@ -1,2 +1,0 @@
-Litt tekst
-Meir tekst
