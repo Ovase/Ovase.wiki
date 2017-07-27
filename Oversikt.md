@@ -6,11 +6,11 @@ Ovase.no kjører per i dag på en relativt standard LAMP-stack. Dermed brukes Ap
 
 # Framsida og andre statiske sider
 
-Framsida til Ovase.no kjører Pico CMS. Dette er et minimalt *content management system* som gjør det enkelt å legge ut nyheter på framsida. Artiklene på framsida er Markdown-filer som leses og caches av systemet. Over tid kan det tenkes at Pico CMS fases ut, og at vi heller bruker en enkel, skreddersydd løsning basert på Symfony. Symfony brukes i prosjekt- og aktørdatabasen.
+Framsida til Ovase.no kjører Pico CMS. Denne kan sees på www.ovase.no. Dette er et minimalt *content management system* som gjør det enkelt å legge ut nyheter på framsida. Artiklene på framsida er Markdown-filer som leses og caches av systemet. Over tid kan det tenkes at Pico CMS fases ut, og at vi heller bruker en enkel, skreddersydd løsning basert på Symfony. Symfony brukes i prosjekt- og aktørdatabasen.
 
 # Prosjekt- og aktørdatabasen
 
-TODO
+Prosjekt- og aktørdatabasen er et skreddersydd system basert på Symfony. Sidene kan i skrivende stund sees på proto.ovase.no.
 
 # Fagwiki
 
