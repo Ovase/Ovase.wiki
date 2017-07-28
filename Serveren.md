@@ -8,7 +8,7 @@ Vi bruker Amazon AWS. Ovase.no kjører på en enkel node av typen EC2 t2.micro.
 
 Vanligvis blir e-poster sendt direkte fra AWS-servere fanget i spam-filtre fordi en del av Amazon sin IP-er er svartelistet, og fordi de ikke har *reverse DNS*. I tillegg struper Amazon utsendelse av e-post på nettverksnivå, og man kan da ikke regne med at alle e-poster blir sendt ut.
 
-Dette har vi ordnet ved å sette opp reverse DNS, SPF (Sender Policy Framework), og vi har forespurt Amazon om å oppheve e-post-kvotene våre. E-poster sendes ved å bruke `sendmail`-kommandoen. I bakkant er det programmet Postfix som kjører når man bruker `sendmail`-kommandoen.
+Dette har vi ordnet ved å spørre Amazon om å oppheve e-postkvotene våre og sette opp reverse DNS. Vi har også ordnet SPF (Sender Policy Framework) hos Domeneshop. E-poster sendes ved å bruke `sendmail`-kommandoen. I bakkant er det programmet Postfix som kjører når man bruker `sendmail`-kommandoen. Merk at innkommende e-post blir håndtert av Domeneshop sitt e-postsystem.
 
 # Annet
 
