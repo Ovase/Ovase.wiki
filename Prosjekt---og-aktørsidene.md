@@ -12,4 +12,4 @@ Symfony har god støtte for å opprette skjemaer (forms), men gir lite hjelp om 
 
 ## Styling/CSS
 
-Disse sidene bruker [FontAwesome](http://fontawesome.io/) til å vise ulike ikoner, og [Tachyons.io](http://tachyons.io/) som hjelp til å style siden. Tachyons er et CSS-rammeverk som definerer en rekke gjenbrukbare "CSS-atomer" som gjør det enklere å style nye sider.
+Disse sidene bruker [FontAwesome](http://fontawesome.io/) til å vise ulike ikoner, og [Tachyons.io](http://tachyons.io/) som hjelp til å style siden. Tachyons er et CSS-rammeverk som definerer en rekke gjenbrukbare "CSS-atomer" som gjør det enklere å style nye sider. Disse atomene er langt mer grunnleggende enn de komponentene en finner i for eksempel Bootstrap, og dermed unngår vi at siden ser ut som alle andre Boostrap-sider.
