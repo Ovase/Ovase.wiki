@@ -8,4 +8,4 @@ Systemet bygger på [Symfony](https://symfony.com/), et PHP-rammeverk for web-ut
 
 ## Skjemaer som går over flere sider
 
-Tekst
+Symfony har god støtte for å opprette skjemaer (forms), men gir lite hjelp om man vil ha et skjema som går over flere sider. Vi bruker et flersidig skjema når personer oppretter eller redigerer prosjekter. Dette har vi implementert ved hjelp av [CraueFormFlowBundle](https://github.com/craue/CraueFormFlowBundle).
