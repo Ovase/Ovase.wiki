@@ -9,3 +9,7 @@ Systemet bygger på [Symfony](https://symfony.com/), et PHP-rammeverk for web-ut
 ## Skjemaer som går over flere sider
 
 Symfony har god støtte for å opprette skjemaer (forms), men gir lite hjelp om man vil ha et skjema som går over flere sider. Vi bruker et flersidig skjema når personer oppretter eller redigerer prosjekter. Dette har vi implementert ved hjelp av [CraueFormFlowBundle](https://github.com/craue/CraueFormFlowBundle).
+
+## Styling/CSS
+
+Disse sidene bruker [FontAwesome](http://fontawesome.io/) til å vise ulike ikoner, og [Tachyons.io](http://tachyons.io/) som hjelp til å style siden. Tachyons er et CSS-rammeverk som definerer en rekke gjenbrukbare "CSS-atomer" som gjør det enklere å style nye sider.
