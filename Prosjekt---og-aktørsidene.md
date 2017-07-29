@@ -3,3 +3,9 @@ Et skreddersydd system for prosjekter og aktører (virksomheter og personer) ble
 # Kort om teknologien
 
 Systemet bygger på [Symfony](https://symfony.com/), et PHP-rammeverk for web-utvikling. Symfony legger til rette for Model-View-Controller-mønsteret (MVC). På serveren eksisterer domene-spesifikke modell-klasser som *Project*, *Person*, og *Actor*. Brukere sender forespørsler til kontrollere, som svarer med å sende tilbake et *view*. Videre brukes en MySQL-database for persistens, og Postfix brukes for å sende ut e-post.
+
+# Greit å vite
+
+## Skjemaer som går over flere sider
+
+Tekst
