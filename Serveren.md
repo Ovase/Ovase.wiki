@@ -12,4 +12,4 @@ Dette har vi ordnet ved å spørre Amazon om å oppheve e-postkvotene våre og s
 
 # Annet
 
-Vår type server har vanligvis ikke swap-minne, men dette har vi installert for å forhindre at serveren går tom for minne i visse sjelden situasjoner. Dette ble gjort ved å følge [denne guiden](http://www.the-tech-tutorial.com/adding-swap-to-any-ec2-instance/).
+Vår type server har vanligvis ikke swap-minne, men dette har vi installert for å forhindre at serveren går tom for minne i visse sjeldne situasjoner. Dette ble gjort ved å følge [denne guiden](http://www.the-tech-tutorial.com/adding-swap-to-any-ec2-instance/).
