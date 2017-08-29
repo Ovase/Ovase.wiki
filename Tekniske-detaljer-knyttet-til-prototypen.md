@@ -34,9 +34,9 @@ Når man beveger seg mellom ulike sider, lagres bare de data som er del av forme
 3. Filopplastningsfeltet vil nå være tomt, fordi det er implementert med et simpelt input-felt [som dette](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/file).
 4. Om man så igjen går til en annen side, vil de tidligere opplastede bildene bli overskrevet med en tom filliste.
 
-For å forhindre dette, har vi i tillegg et skjult felt som inneholder en samling av objekter av klassen `ProjectImageType`. Dette kan sees [her](https://github.com/Ovase/Ovase/blob/pedervl/in-progress/systems/proto/src/AppBundle/Form/EditProjectStep1Form.php#L58). For å flytte opplastede bilder til dette feltet har vi registrert en hook som kjører før CraueFormFlowBundle prøver å binde skjemadata fra klienten til `Project`-modellen. Denne hooken kan sees [her](https://github.com/Ovase/Ovase/blob/pedervl/in-progress/systems/proto/src/AppBundle/Form/CreateProjectFlow.php#L88).
+For å forhindre dette, har vi i tillegg et skjult felt som inneholder en samling av objekter av klassen `ProjectImageType`. Dette kan sees [her](https://github.com/Ovase/Ovase/blob/pedervl/in-progress/systems/proto/src/AppBundle/Form/EditProjectStep1Form.php#L58). For å flytte opplastede bilder til dette feltet har vi registrert en hook som kjører før CraueFormFlowBundle prøver å binde skjemadata i requesten fra klienten til `Project`-modellen. Denne hooken kan sees [her](https://github.com/Ovase/Ovase/blob/pedervl/in-progress/systems/proto/src/AppBundle/Form/CreateProjectFlow.php#L88).
 
 Kort sagt gjør den følgende:
 1. Finnes opplastede bilder? 
 2. Hvis ja, lag `ProjectImage`-objekter og last opp bildene til Cloudinary
-3. Endre den innkommende requesten slik at det skjulte feltet blir fylt av `ProjectImage`-objekter.
+3. Endre den innkommende requesten slik at det skjulte feltet blir fylt av `ProjectImageType`-objekter (egentlig fyller vi bare det skjulte feltet med data som kan deserialiseres til `ProjectImageType`-objekter).
