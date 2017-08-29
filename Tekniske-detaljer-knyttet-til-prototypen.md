@@ -23,3 +23,7 @@ Ovase.no mangler noen sikkerhetstiltak:
 # Bildeopplasting
 
 Når brukere oppretter objekter som inneholder bilder (prosjekter, person-profiler, ...) blir disse bildene lastet opp til Ovase sin [Cloudinary](http://cloudinary.com/)-konto. I databasen lagres URL-en til det opplastede bildet. Dette fungerer bra, men foreløpig har det ikke blitt implementert en måte å slette disse bildene (Cloudinary sitt API støtter sletting av bilder). Det betyr at selv om en bruker for eksempel sletter et prosjekt, vil bildene fra prosjektet fortsatt eksistere hos Cloudinary og ta opp plass. En gratis-konto hos Cloudinary gir 2GB lagring. Et annet problem er at utviklermiljøet også bruker Cloudinary, med samme konto som produksjonsmiljøet.
+
+# Nyttig info om flersideskjemaer
+
+Når man registrerer et nytt prosjekt i prosjektdatabasen må man fylle ut et skjema med flere sider. For å implementere dette har vi brukt [CraueFormFlow](https://github.com/craue/CraueFormFlowBundle).
